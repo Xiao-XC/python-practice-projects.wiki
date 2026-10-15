@@ -29,11 +29,3 @@ Project | Type | Concepts
 
 Documentation for my [[python-projects](https://github.com/Xiao-XC/python-practice-projects)](https://github.com/Xiao-XC/python-practice-projects) repo. I'm a junior-year student learning Python with a focus on data/AI, starting with freeCodeCamp labs and moving into independent projects.
 
-## Projects
-
-| Project | Type | Concepts |
-|---|---|---|
-| [[User-Configuration-Manager]] | freeCodeCamp lab | dictionaries, tuples, f-strings, control flow |
-| [[ISBN-Validator]] | freeCodeCamp debugging lab | debugging, string slicing, try/except |
-| [[Planet-Class]] | freeCodeCamp lab | classes, `__init__`, `__str__`, `raise` |
-
