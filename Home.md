@@ -1,10 +1,51 @@
-[Home.md](https://github.com/user-attachments/files/33517516/Home.md)
-[How-I-Learn.md](https://github.com/user-attachments/files/33517517/How-I-Learn.md)
-[ISBN-Validator.md](https://github.com/user-attachments/files/33517518/ISBN-Validator.md)
-[Planet-Class.md](https://github.com/user-attachments/files/33517519/Planet-Class.md)
-[Planned-Projects.md](https://github.com/user-attachments/files/33517520/Planned-Projects.md)
-[Project-Template.md](https://github.com/user-attachments/files/33517521/Project-Template.md)
-[Skill-Roadmap.md](https://github.com/user-attachments/files/33517522/Skill-Roadmap.md)
-[User-Configuration-Manager.md](https://github.com/user-attachments/files/33517523/User-Configuration-Manager.md)
-[_Footer.md](https://github.com/user-attachments/files/33517524/_Footer.md)
-[_Sidebar.md](https://github.com/user-attachments/files/33517525/_Sidebar.md)
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><h1>Python Projects Wiki</h1>
+<p>Documentation for my <a href="https://github.com/Xiao-XC/python-projects">python-projects</a> repo. I'm a junior-year student learning Python with a focus on data/AI, starting with freeCodeCamp labs and moving into independent projects.</p>
+<h2>Projects</h2>
+
+Project | Type | Concepts
+-- | -- | --
+[[User-Configuration-Manager]] | freeCodeCamp lab | dictionaries, tuples, f-strings, control flow
+[[ISBN-Validator]] | freeCodeCamp debugging lab | debugging, string slicing, try/except
+[[Planet-Class]] | freeCodeCamp lab | classes, __init__, __str__, raise
+
+
+<h2>Guides</h2>
+<ul>
+<li>[[Skill-Roadmap]]: what I'm learning, in order</li>
+<li>[[Planned-Projects]]: independent data/AI projects coming next</li>
+<li>[[How-I-Learn]]: my workflow for building and documenting each project</li>
+<li>[[Project-Template]]: the page format every project follows</li>
+</ul>
+<h2>Repo layout</h2>
+<ul>
+<li><code>Labs/</code>: freeCodeCamp labs</li>
+<li><code>projects/</code>: independent projects (coming soon)</li>
+<li>Each project folder has its own README; the root README lists everything.</li>
+</ul></body></html><!--EndFragment-->
+</body>
+</html># Python Projects Wiki
+
+Documentation for my [[python-projects](https://github.com/Xiao-XC/python-projects)](https://github.com/Xiao-XC/python-projects) repo. I'm a junior-year student learning Python with a focus on data/AI, starting with freeCodeCamp labs and moving into independent projects.
+
+## Projects
+
+| Project | Type | Concepts |
+|---|---|---|
+| [[User-Configuration-Manager]] | freeCodeCamp lab | dictionaries, tuples, f-strings, control flow |
+| [[ISBN-Validator]] | freeCodeCamp debugging lab | debugging, string slicing, try/except |
+| [[Planet-Class]] | freeCodeCamp lab | classes, `__init__`, `__str__`, `raise` |
+
+## Guides
+
+- [[Skill-Roadmap]]: what I'm learning, in order
+- [[Planned-Projects]]: independent data/AI projects coming next
+- [[How-I-Learn]]: my workflow for building and documenting each project
+- [[Project-Template]]: the page format every project follows
+
+## Repo layout
+
+- `Labs/`: freeCodeCamp labs
+- `projects/`: independent projects (coming soon)
+- Each project folder has its own README; the root README lists everything.
