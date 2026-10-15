@@ -27,7 +27,7 @@ Project | Type | Concepts
 </body>
 </html># Python Projects Wiki
 
-Documentation for my [[python-projects](https://github.com/Xiao-XC/python-practice-projects)](https://github.com/Xiao-XC/python-projects) repo. I'm a junior-year student learning Python with a focus on data/AI, starting with freeCodeCamp labs and moving into independent projects.
+Documentation for my [[python-projects](https://github.com/Xiao-XC/python-practice-projects)](https://github.com/Xiao-XC/python-practice-projects) repo. I'm a junior-year student learning Python with a focus on data/AI, starting with freeCodeCamp labs and moving into independent projects.
 
 ## Projects
 
