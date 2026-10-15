@@ -37,15 +37,3 @@ Documentation for my [[python-projects](https://github.com/Xiao-XC/python-practi
 | [[ISBN-Validator]] | freeCodeCamp debugging lab | debugging, string slicing, try/except |
 | [[Planet-Class]] | freeCodeCamp lab | classes, `__init__`, `__str__`, `raise` |
 
-## Guides
-
-- [[Skill-Roadmap]]: what I'm learning, in order
-- [[Planned-Projects]]: independent data/AI projects coming next
-- [[How-I-Learn]]: my workflow for building and documenting each project
-- [[Project-Template]]: the page format every project follows
-
-## Repo layout
-
-- `Labs/`: freeCodeCamp labs
-- `projects/`: independent projects (coming soon)
-- Each project folder has its own README; the root README lists everything.
